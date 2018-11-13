@@ -3,13 +3,17 @@
   - [FBFPlayerableCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerableCharacter)
   - [FBFEnemyCharacer](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer)
 
-- [FStatus](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
+- [__FStatus__](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
   - [FHealth](https://github.com/pknu-wap/UE4STAG/wiki/FHealth)
   - [FEnergy](https://github.com/pknu-wap/UE4STAG/wiki/FEnergy)
   - [FShield](https://github.com/pknu-wap/UE4STAG/wiki/FShield) 
-- [FIncrement](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
+- [__FIncrement__](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
 
-- [SpellController](https://github.com/pknu-wap/UE4STAG/wiki/SpellController)
-  - [BaseSpell](https://github.com/pknu-wap/UE4STAG/wiki/BaseSpell)
-- [CCController](https://github.com/pknu-wap/UE4STAG/wiki/CCController)
+- [__FSpellController__](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
+  - [FBaseSpell](https://github.com/pknu-wap/UE4STAG/wiki/FBaseSpell)
+
+- [__FCCController__](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
   - [BaseCC](https://github.com/pknu-wap/UE4STAG/wiki/BaseCC)
+    - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun)
+    - [FSilent](https://github.com/pknu-wap/UE4STAG/wiki/FSilent)
+    - [FSlow](https://github.com/pknu-wap/UE4STAG/wiki/FSlow)
