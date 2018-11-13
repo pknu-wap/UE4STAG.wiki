@@ -1,5 +1,5 @@
 [__HOME__](https://github.com/pknu-wap/UE4STAG/wiki)
-- [__FBFCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
+- [__FBFCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable)
   - [FBFPlayerableCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerableCharacter)
   - [FBFEnemyCharacer](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer)
 
