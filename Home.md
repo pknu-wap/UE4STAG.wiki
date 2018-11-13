@@ -3,7 +3,7 @@
 - [__FBFPlayerController__](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerController) 
 - [__FBFGameMode__](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameMode)
 - [__FBFCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable)
-  - [FBFPlayerableCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerableCharacter)
+  - [FBFPlayableCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter)
   - [FBFEnemyCharacer](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer)
 
 - [__FStatus__](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
