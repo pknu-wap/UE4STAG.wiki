@@ -6,6 +6,7 @@
 ```c++
 FHealth Health;
 FIncrement AttackIncrement;
-SpellController SpellCon;
+FSpellController SpellController;
+FCCController CCController;
 Custom Mode - Evade - 회피속도 조절 
 ```
