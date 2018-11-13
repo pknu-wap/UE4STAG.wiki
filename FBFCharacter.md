@@ -1,3 +1,5 @@
+
+```c++
 // 체력/최대 체력
 FHealth Health;
 // 공격력 계수
@@ -33,3 +35,4 @@ struct FHealth
      FMath::Clamp(Point, 0, MaxPoint);
   }
 }
+```
