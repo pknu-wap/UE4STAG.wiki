@@ -4,10 +4,8 @@
 - [__FIncrement__](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement) 
 
 ```c++
-// 체력/최대 체력
 FHealth Health;
-// 공격력 계수
 FIncrement AttackIncrement;
 SpellController SpellCon;
-
+Custom Mode - Evade - 회피속도 조절 
 ```
