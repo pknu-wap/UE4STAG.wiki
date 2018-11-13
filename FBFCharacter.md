@@ -1,4 +1,4 @@
-## [FBFCharacter](#FBFCharacter)
+## [FBFCharacter](#FBFCharacter)- [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable)
 케릭터형 유닛 - 플레이어,적의 기본 클래스
 - [__FBFPlayerableCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerableCharacter) 
 - [__FBFEnemyCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacter)
