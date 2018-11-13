@@ -1,5 +1,6 @@
 - [__FBFCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
 
+- 가독성만 괜찮다면 Health, Energy, Shield 를 이것으로 통합해도 괜찮음...
 ```c++
 struct FStatus
 {
