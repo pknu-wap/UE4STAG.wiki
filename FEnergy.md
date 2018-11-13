@@ -19,9 +19,10 @@ struct FEnergy
      Energy = InEnergy;
      FMath::Clamp(Energy, 0, MaxEnergy);
   }
-  void RecoverEnergy(float DeltaTime)
+  // Tick 안의 DeltaTime을 매개변수로 받아옴
+  void RecoverEnergy(float InDeltaTime)
   {   
-     CurrentRecoveryCycleTime -= DeltaTime;
+     CurrentRecoveryCycleTime -= InDeltaTime;
      
      if(CurrentRecoveryCycleTime <= 0)
        {     
