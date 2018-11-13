@@ -2,8 +2,8 @@
 
 ## <a name="Commander_Chapter"></a> Commander_Chapter
 __FBFPlayerableCharacter__
-- [__Chapter Info__](#ChapterInfo)
 
 ```c++
+FEnergy Energy;
 
 ```
