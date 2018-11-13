@@ -1,4 +1,4 @@
-- [__FBFCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
+- [__FBFPlayableCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter)
 - [__FStatus__](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
 
 ```c++
