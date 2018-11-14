@@ -2,8 +2,8 @@
 - [__FBFGameInstance__](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameInstance) : GameInstance
   - [__언리얼 제공 커스텀__]
     - [_FBFPlayerController_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerController) : PlayerController 
-    - [_FBFGameMode_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameMode) : GameModeBase
     - [_FBFPlayerState_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerState) : PlayerState
+    - [_FBFGameMode_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameMode) : GameModeBase
     - [_FBFSaveGame_](https://github.com/pknu-wap/UE4STAG/wiki/FBFSaveGAme) : SaveGame
   - [__추가 모듈__]
     - [_UIManager_](https://github.com/pknu-wap/UE4STAG/wiki/UIManager)
