@@ -5,14 +5,14 @@
     - [_FBFGameMode_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameMode) : GameModeBase
     - [_FBFPlayerState_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerState) : PlayerState
     - [_SaveManager_](https://github.com/pknu-wap/UE4STAG/wiki/SaveManager)
+    - [_SoundManager_](https://github.com/pknu-wap/UE4STAG/wiki/SoundManager) : SaveGame
   - [__추가 모듈__]
     - [_UIManager_](https://github.com/pknu-wap/UE4STAG/wiki/UIManager)
-    - [_SoundManager_](https://github.com/pknu-wap/UE4STAG/wiki/SoundManager)
     - [_GameFlowManager_](https://github.com/pknu-wap/UE4STAG/wiki/GameFlowManager)
   - [__유닛__]
-    - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable)
-      - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter)
-      - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer)
+    - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
+      - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : FBFCharacter
+      - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : FBFCharacter
   - [__유닛 컴포넌트__]
     - [_FStatus_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
       - [FHealth](https://github.com/pknu-wap/UE4STAG/wiki/FHealth)
@@ -23,6 +23,6 @@
       - [FBaseSpell](https://github.com/pknu-wap/UE4STAG/wiki/FBaseSpell)
     - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
       - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun)
-        - [FSilent](https://github.com/pknu-wap/UE4STAG/wiki/FSilent)
-        - [FSlow](https://github.com/pknu-wap/UE4STAG/wiki/FSlow)
+        - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun) : FBaseCC(https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+        - [FSilent](https://github.com/pknu-wap/UE4STAG/wiki/FSilent) : FBaseCC(https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+        - [FSlow](https://github.com/pknu-wap/UE4STAG/wiki/FSlow) : FBaseCC(https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
