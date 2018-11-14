@@ -2,8 +2,17 @@
 - [__FStatus__](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
 
 ```c++
+#include "CoreMinimal.h"
+#include "Engine.h"
+#include "Math.h"
+#include "Status.generated.h"
+/**
+ *
+ */
+USTRUCT()
 struct FEnergy
 {
+ GENERATED_USTRUCT_BODY()
  int Energy;
  int MaxEnergy;
  int RecoveryEnergy;
