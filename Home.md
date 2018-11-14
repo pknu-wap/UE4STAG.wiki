@@ -2,13 +2,13 @@
 - [__FBFGameInstance__](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameInstance) : GameInstance
   - [__언리얼 제공 커스텀__]
     - [_FBFPlayerController_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerController) : PlayerController 
+    - [_FBFGameState_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameState) : GameState
     - [_FBFPlayerState_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerState) : PlayerState
     - [_FBFGameMode_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameMode) : GameModeBase
     - [_FBFSaveGame_](https://github.com/pknu-wap/UE4STAG/wiki/FBFSaveGAme) : SaveGame
   - [__추가 모듈__]
     - [_UIManager_](https://github.com/pknu-wap/UE4STAG/wiki/UIManager)
     - [_SoundManager_](https://github.com/pknu-wap/UE4STAG/wiki/SoundManager)
-    - [_GameFlowManager_](https://github.com/pknu-wap/UE4STAG/wiki/GameFlowManager)
   - [__유닛__]
     - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
       - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
