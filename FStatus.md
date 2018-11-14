@@ -2,8 +2,17 @@
 
 - 가독성만 괜찮다면 Health, Energy, Shield 를 이것으로 통합해도 괜찮음...
 ```c++
+#pragma once
+
+#include "CoreMinimal.h"
+#include "Engine.h"
+#include "Math.h"
+#include "Status.generated.h"
+
+USTRUCT()
 struct FStatus
 {
+ GENERATED_USTRUCT_BODY()
  int Point;
  int MaxPoint;
  int RecoveryPoint;
