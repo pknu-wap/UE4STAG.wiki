@@ -10,7 +10,7 @@
 /**
  *
  */
-USTRUCT(BlueprintType)
+USTRUCT()
 struct FHealth
 {
 	GENERATED_USTRUCT_BODY()
