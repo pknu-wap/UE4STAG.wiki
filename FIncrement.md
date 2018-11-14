@@ -7,8 +7,15 @@ __FBFCharacter__
 계수를 관리하기 위한 구조체
 
 ```C++
+#pragma once
+
+#include "CoreMinimal.h"
+#include "Math.h"
+#include "Increment.generated.h"
+USTRUCT()
 struct FIncrement
 {
+  GENERATED_USTRUCT_BODY()
   float Point;
   float MaxPoint;
 
@@ -21,20 +28,5 @@ struct FIncrement
      Point = InPoint;
      FMath::Clamp(Point, 0, MaxPoint);
   }
-}
-struct FHealth
-{
- int Hp;
- int MaxHp;
-
- float GetHealth()
-  {
-     return Point;
-  }
-  void SetHelath(float InHealth)
-  {
-     Point = InPoint;
-     FMath::Clamp(Point, 0, MaxPoint);
-  }
-}
+};
 ```
