@@ -39,5 +39,5 @@ struct FEnergy
           CurrentRecoveryCycleTime = RecoveryCycleTime;
        }
   }
-}
+};
 ```
