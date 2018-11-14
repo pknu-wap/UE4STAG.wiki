@@ -11,8 +11,8 @@
     - [_GameFlowManager_](https://github.com/pknu-wap/UE4STAG/wiki/GameFlowManager)
   - [__유닛__]
     - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
-      - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : FBFCharacter
-      - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : FBFCharacter
+      - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
+      - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
   - [__유닛 컴포넌트__]
     - [_FStatus_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
       - [FHealth](https://github.com/pknu-wap/UE4STAG/wiki/FHealth)
@@ -23,6 +23,6 @@
       - [FBaseSpell](https://github.com/pknu-wap/UE4STAG/wiki/FBaseSpell)
     - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
       - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun) : FBaseCC(https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FSilent](https://github.com/pknu-wap/UE4STAG/wiki/FSilent) : FBaseCC(https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FSlow](https://github.com/pknu-wap/UE4STAG/wiki/FSlow) : FBaseCC(https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+        - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+        - [FSilent](https://github.com/pknu-wap/UE4STAG/wiki/FSilent) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+        - [FSlow](https://github.com/pknu-wap/UE4STAG/wiki/FSlow) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
