@@ -39,5 +39,5 @@ struct FStatus
           CurrentRecoveryCycleTime = RecoveryCycleTime;
        }
   }
-}
+};
 ```
