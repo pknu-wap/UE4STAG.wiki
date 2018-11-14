@@ -2,8 +2,10 @@
 - [__FStatus__](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
 
 ```c++
+USTRUCT(BlueprintType)
 struct FHealth
 {
+ GENERATED_USTRUCT_BODY();
  int Hp;
  int MaxHp;
 
