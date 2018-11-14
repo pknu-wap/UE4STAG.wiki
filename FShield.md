@@ -2,8 +2,17 @@
 - [__FStatus__](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
 
 ```c++
+#include "CoreMinimal.h"
+#include "Engine.h"
+#include "Math.h"
+#include "Status.generated.h"
+/**
+ *
+ */
+USTRUCT()
 struct FShield
 {
+ GENERATED_USTRUCT_BODY()
  int Shield;
  int MaxShield;
  int RecoveryShield;
