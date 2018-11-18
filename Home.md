@@ -1,3 +1,5 @@
+대부분이 블루프린트로 작성될 것임
+
 [__HOME__](https://github.com/pknu-wap/UE4STAG/wiki) 
 - [__FBFGameInstance__](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameInstance) : GameInstance
   - [__언리얼 제공 커스텀__]
@@ -15,12 +17,9 @@
       - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
   - [__유닛 컴포넌트__]
     - [_FStatus_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
-      - [FHealth](https://github.com/pknu-wap/UE4STAG/wiki/FHealth)
-      - [FEnergy](https://github.com/pknu-wap/UE4STAG/wiki/FEnergy)
-      - [FShield](https://github.com/pknu-wap/UE4STAG/wiki/FShield) 
     - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
-    - [_FSpellController_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
-      - [FBaseSpell](https://github.com/pknu-wap/UE4STAG/wiki/FBaseSpell)
+    - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
+     
     - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
       - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
         - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
