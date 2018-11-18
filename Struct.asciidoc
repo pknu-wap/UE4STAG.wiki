@@ -1,4 +1,4 @@
-- [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/S_Status)
+- [__S_Status__](https://github.com/pknu-wap/UE4STAG/wiki/S_Status)
 - [_S_SkillInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
 - [_S_CClInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
 - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
