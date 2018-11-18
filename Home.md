@@ -9,14 +9,16 @@
     - [_FBFGameModeBase_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameModeBase) : GameModeBase
     - [_FBFSaveGame_](https://github.com/pknu-wap/UE4STAG/wiki/FBFSaveGAme) : SaveGame
   - [__추가 모듈__]
-    - [_UIManager_](https://github.com/pknu-wap/UE4STAG/wiki/UIManager)
-    - [_SoundManager_](https://github.com/pknu-wap/UE4STAG/wiki/SoundManager)
+    - [__사운드__]
+      - [_SoundManager_](https://github.com/pknu-wap/UE4STAG/wiki/SoundManager)
+    - [__위젯__]
+      - [_Widget_](https://github.com/pknu-wap/UE4STAG/wiki/Widget)
   - [__유닛__]
     - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
       - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
       - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
   - [__유닛 컴포넌트__]
-    - [_FStatus_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
+    - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
     - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
     - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
      
