@@ -11,16 +11,15 @@
       - [_SoundManager_](https://github.com/pknu-wap/UE4STAG/wiki/SoundManager)
     - [__위젯__]
       - [_Widget_](https://github.com/pknu-wap/UE4STAG/wiki/Widget)
+
+
   - [__유닛__]
     - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
       - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
       - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
-    - [__유닛 구조체__]
-      - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/S_Status)
-      - [_S_SkillInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
-      - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
+    - [__구조체__](https://github.com/pknu-wap/UE4STAG/wiki/Struct)
+    - [__열거형__](https://github.com/pknu-wap/UE4STAG/wiki/Enum)
     - [__스폰 액터__]
       - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/MasterSkill)
         - [Skill_Spell_Basic](https://github.com/pknu-wap/UE4STAG/wiki/Skill_Spell_Basic)
-      - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
-        - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+      - [_Skill_CC_](https://github.com/pknu-wap/UE4STAG/wiki/MasterCC)
