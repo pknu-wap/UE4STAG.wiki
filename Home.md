@@ -18,7 +18,7 @@
       - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
       - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
     - [__유닛 구조체__]
-      - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
+      - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/S_Status)
       - [_S_SkillInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
       - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
       - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
