@@ -17,13 +17,10 @@
     - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
       - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
       - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
-  - [__유닛 컴포넌트__]
-    - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
-    - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
-    - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
-     
-    - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
-      - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FStun](https://github.com/pknu-wap/UE4STAG/wiki/FStun) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FSilent](https://github.com/pknu-wap/UE4STAG/wiki/FSilent) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
-        - [FSlow](https://github.com/pknu-wap/UE4STAG/wiki/FSlow) : [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
+    - [__유닛 구조체__]
+      - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/FStatus)
+      - [_S_SkillInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
+      - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
+      - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
+      - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
+        - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
