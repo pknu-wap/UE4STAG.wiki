@@ -21,6 +21,8 @@
       - [_S_Status_](https://github.com/pknu-wap/UE4STAG/wiki/S_Status)
       - [_S_SkillInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
       - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)
+    - [__스폰 액터__]
       - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/FSpellController)
+        - [Skill_Spell_Basic](https://github.com/pknu-wap/UE4STAG/wiki/Skill_Spell_Basic)
       - [_FCCController_](https://github.com/pknu-wap/UE4STAG/wiki/FCCController)
         - [FBaseCC](https://github.com/pknu-wap/UE4STAG/wiki/FBaseCC)
