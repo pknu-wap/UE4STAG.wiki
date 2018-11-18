@@ -3,6 +3,5 @@
   - SaveSlot
 - Main
   - Status (체력,방어력, 쉴드)
-  - Skill
-    - HotKeyContainer
-    - HotKey
+  - HotKeyRow (스킬 단축키버튼을 담는 Row Container) 
+  - HotKey
