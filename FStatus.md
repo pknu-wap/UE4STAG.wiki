@@ -1,42 +1,16 @@
 - [__FBFCharacter__](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
 
-- 가독성만 괜찮다면 Health, Energy, Shield 를 이것으로 통합해도 괜찮음...
-```c++
-#pragma once
+C++로 작성할 예정이였으나
+구조체로 만들기엔 변수가 몇 가지 없고 UI 변수가 많아서 통합
+FStatus -> S_Status 구조체
 
-#include "CoreMinimal.h"
-#include "Math.h"
-#include "Status.generated.h"
+int CurrentValue;
+int MaxValue;
+bool bHasRegen;
+리잰 속도
+StatusBar 업데이트 시간
+StatusBar Lerp
+등등
 
-USTRUCT()
-struct FStatus
-{
- GENERATED_USTRUCT_BODY()
- int Point;
- int MaxPoint;
- int RecoveryPoint;
- float CurrentRecoveryCycleTime; 
- float RecoveryCycleTime;
-
- float GetPoint()
-  {
-     return Point;
-  }
-  void SetPoint(float InPoint)
-  {
-     Point = InPoint;
-     FMath::Clamp(Point, 0, MaxPoint);
-  }
-  // Tick 안의 DeltaTime을 매개변수로 받아옴
-  void RecoverPoint(float InDeltaTime)
-  {   
-     CurrentRecoveryCycleTime -= InDeltaTime;
-     
-     if(CurrentRecoveryCycleTime <= 0)
-       {     
-          Point += RecoveryEnergy;
-          CurrentRecoveryCycleTime = RecoveryCycleTime;
-       }
-  }
-};
-```
+체력, 방어력, 기력 모두
+같은 구조체에 같은 Widget 사용할 예정
