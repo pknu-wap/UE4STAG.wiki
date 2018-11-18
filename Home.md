@@ -19,8 +19,10 @@
     - [_FBFCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)  : [__ISaveable__](https://github.com/pknu-wap/UE4STAG/wiki/ISaveable) : ACharacter
       - [_FBFPlayableCharacter_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayableCharacter) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
       - [_FBFEnemyCharacer_](https://github.com/pknu-wap/UE4STAG/wiki/FBFEnemyCharacer) : [FBFCharacter](https://github.com/pknu-wap/UE4STAG/wiki/FBFCharacter)
-    - [__구조체__](https://github.com/pknu-wap/UE4STAG/wiki/Struct)
-    - [__열거형__](https://github.com/pknu-wap/UE4STAG/wiki/Enum)
+    - [__구조체__]
+      - [_Struct_](https://github.com/pknu-wap/UE4STAG/wiki/Struct)
+    - [__열거형__]
+      - [_Enum_](https://github.com/pknu-wap/UE4STAG/wiki/Enum)
     - [__스폰 액터__]
       - [_MasterSkill_](https://github.com/pknu-wap/UE4STAG/wiki/MasterSkill)
         - [Skill_Spell_Basic](https://github.com/pknu-wap/UE4STAG/wiki/Skill_Spell_Basic)
