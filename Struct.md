@@ -1,5 +1,4 @@
-- [__S_Status__](https://github.com/pknu-wap/UE4STAG/wiki/S_Status)
- - [_S_SkillInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
- - [_S_CClInfo_](https://github.com/pknu-wap/UE4STAG/wiki/S_SkillInfo)
- - [_FIncrement_](https://github.com/pknu-wap/UE4STAG/wiki/FIncrement)\
-- [_FBFPlayerController_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerController)
+S_Status
+S_SkillInfo
+S_CClInfo
+FIncrement
