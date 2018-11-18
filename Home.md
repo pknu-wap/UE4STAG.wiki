@@ -6,7 +6,7 @@
     - [_FBFPlayerController_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerController) : PlayerController 
     - [_FBFGameState_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameState) : GameState
     - [_FBFPlayerState_](https://github.com/pknu-wap/UE4STAG/wiki/FBFPlayerState) : PlayerState
-    - [_FBFGameMode_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameMode) : GameModeBase
+    - [_FBFGameModeBase_](https://github.com/pknu-wap/UE4STAG/wiki/FBFGameModeBase) : GameModeBase
     - [_FBFSaveGame_](https://github.com/pknu-wap/UE4STAG/wiki/FBFSaveGAme) : SaveGame
   - [__추가 모듈__]
     - [_UIManager_](https://github.com/pknu-wap/UE4STAG/wiki/UIManager)
