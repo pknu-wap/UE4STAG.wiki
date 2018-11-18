@@ -1,8 +1,8 @@
--Menu
-  -SaveSlotContainer
-  -SaveSlot
--Main
-  -Status (체력,방어력, 쉴드)
-  -Skill
+- Menu
+  - SaveSlotContainer
+  - SaveSlot
+- Main
+  - Status (체력,방어력, 쉴드)
+  - Skill
    - HotKeyContainer
    - HotKey
